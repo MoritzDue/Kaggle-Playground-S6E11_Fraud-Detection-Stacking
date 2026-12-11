@@ -1,0 +1,85 @@
+{
+ "cv_exp013": 0.9523910058944305,
+ "cv_exp029": 0.9525377893853626,
+ "folds_exp013": [
+  0.9512445681685128,
+  0.9527438841559123,
+  0.9570775528825866,
+  0.9526592165604136,
+  0.9482297270093503
+ ],
+ "folds_exp029": [
+  0.9516620040112871,
+  0.952702766819818,
+  0.9572395939644263,
+  0.9527142913569278,
+  0.9483181107942213
+ ],
+ "folds_up": 4,
+ "splits_up": 13,
+ "weights_added": {
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v6_gb_lgb": {
+   "mean_outer": 0.18958783321086561,
+   "full_data": 0.21459816909758733
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v6_gb_xgb": {
+   "mean_outer": 0.22054695140871786,
+   "full_data": 0.2491052134379607
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v4_lgb_tuned": {
+   "mean_outer": 0.05669101454196398,
+   "full_data": 0.06920635403256353
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v6_glm10": {
+   "mean_outer": 0.06574444725666459,
+   "full_data": 0.07057778224251819
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v4_xgb_tuned": {
+   "mean_outer": -0.0202300376136429,
+   "full_data": -0.02166472704179997
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v4_lgb_h10": {
+   "mean_outer": -0.03227690799801285,
+   "full_data": -0.03442510146461729
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v4_cat_tuned": {
+   "mean_outer": 0.031687679890289484,
+   "full_data": 0.04233283990139783
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_v5_glm": {
+   "mean_outer": -0.07397371712577223,
+   "full_data": -0.09024987873576655
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_tabpfn_100k": {
+   "mean_outer": 0.08450385882151695,
+   "full_data": 0.09142209123500387
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_tabpfn_50k": {
+   "mean_outer": 0.03732003994019524,
+   "full_data": 0.03740775229170159
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_raw_lgb": {
+   "mean_outer": 0.045777912866582865,
+   "full_data": 0.048571676662455515
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_raw_xgb": {
+   "mean_outer": -0.020022463705611657,
+   "full_data": -0.02440946469279164
+  },
+  "ps_s6e11_tabpfn_gbdt_oof__pair_raw_cat": {
+   "mean_outer": 0.02059348230546325,
+   "full_data": 0.025131247239886984
+  }
+ },
+ "dropped_duplicates": {},
+ "test_zones": [
+  {
+   "column": "merchant_risk_score",
+   "tail": "lower",
+   "cutoff": 13.1,
+   "fit_rows": 12736
+  }
+ ],
+ "test_demoted_rows": 5467,
+ "test_spearman_vs_exp013": 0.9995346230367732
+}

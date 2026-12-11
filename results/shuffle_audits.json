@@ -1,0 +1,26 @@
+{
+ "exp001_lgb3_digitte": {
+  "status": "not run (single model, not a stack)",
+  "shuffled_auc": null
+ },
+ "exp002_stack_bank-all_c001": {
+  "status": "passed",
+  "shuffled_auc": 0.49737960327445785
+ },
+ "exp002_stack_bank-all_c01": {
+  "status": "passed",
+  "shuffled_auc": 0.49518953048379877
+ },
+ "exp013_nested_lowrisk_zones-min1000": {
+  "status": "passed",
+  "shuffled_auc": 0.49737960327445785
+ },
+ "exp029_stack_sadam_zones-all13": {
+  "status": "passed",
+  "shuffled_auc": 0.4966194903234322
+ },
+ "exp031_glmboost_k10_refit-k10": {
+  "status": "passed",
+  "shuffled_auc": 0.497067719904543
+ }
+}
