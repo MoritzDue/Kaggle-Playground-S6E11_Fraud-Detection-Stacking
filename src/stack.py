@@ -1,9 +1,9 @@
-"""Nested logistic stack on logit-ranks, with fold-local zero-fraud zones.
+"""Logistic stack on logit-ranks, with fold-local zero-fraud zones.
 
-Every member is an out-of-fold (OOF) prediction made on the community folds
-StratifiedKFold(5, shuffle=True, random_state=42). The stacker is scored on
-different outer splits (seeds 7, 8, 9), and everything that sees labels
-(stacker weights, zone cutoffs) is fit on the outer training rows only.
+Members are precomputed out-of-fold (OOF) predictions, mostly from the shared
+5-fold split. The stacker is scored on separate splits (seeds 7, 8, 9), with
+stacker weights and zone cutoffs fit on the training rows only. This is not
+fully nested end-to-end CV: base models are not refit inside these splits.
 """
 
 import numpy as np
@@ -69,7 +69,7 @@ def demote(margins, features, zones):
 
 
 def nested_oof(X, features, y, widths, min_rows=MIN_ROWS, seeds=SEEDS):
-    """Stack OOF for several nested member sets at once (the first `w` columns each).
+    """Cross-validate the stacker on fixed OOF features for nested member sets.
 
     For each outer seed and fold: fit the logistic stacker and the zones on the
     outer training rows, predict the held-out rows. Seeds are combined by

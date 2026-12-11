@@ -70,7 +70,7 @@ class StackTest(unittest.TestCase):
         self.assertTrue((np.argsort(adjusted[flagged]) == np.argsort(margins[flagged])).all())
 
     def test_shuffled_labels_give_chance_auc(self):
-        # Leakage audit in miniature: with permuted labels a nested stack must score about 0.5.
+        # Stacker sanity check: with fixed member scores and permuted labels, AUC should be about 0.5.
         features, y, members = toy()
         y_shuffled = y[np.random.default_rng(3).permutation(len(y))]
         X = rank_matrix(members)

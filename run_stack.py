@@ -1,7 +1,7 @@
 """Rebuild the final stacks: exp013 (142 members) and exp029 (155 members).
 
     python run_stack.py                  # about 6 minutes on 12 threads, ~2.3 GB RAM
-    python run_stack.py --shuffle-labels # leakage audit: CV must fall to about 0.5
+    python run_stack.py --shuffle-labels # stacker shuffle check: CV should be about 0.5
 
 Needs data/{train,test,sample_submission}.csv and members/<name>/{oof,test}.npy
 (python fetch_members.py, plus python train_own_member.py for my own LightGBM).

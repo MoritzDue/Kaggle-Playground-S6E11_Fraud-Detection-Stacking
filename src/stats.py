@@ -19,7 +19,10 @@ def auc(y, score):
 
 
 def paired_delta(y, a, b):
-    """AUC(a) - AUC(b) on the same rows, its standard error and a two-sided p-value."""
+    """AUC(a) - AUC(b), nominal paired SE and two-sided p-value.
+
+    Does not adjust for CV dependence or repeated model selection.
+    """
     y = np.asarray(y).astype(bool)
     pos, neg = y, ~y
     auc_a, a01, a10 = _components(np.asarray(a, float), pos, neg)
